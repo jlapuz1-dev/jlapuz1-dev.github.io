@@ -98,5 +98,6 @@ function displayCustom()
         d6Button.setAttribute("class", "is-hidden")
 
     }
+    display.firstChild.firstChild.setAttribute("src", "./assets/dice-spin.gif")
 
 }                                              
