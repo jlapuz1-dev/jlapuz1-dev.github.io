@@ -1,0 +1,153 @@
+body
+{
+    background-color: #111111;
+    text-align:center;
+    color:antiquewhite;
+}
+div
+{
+    vertical-align: middle;
+    min-width: fit-content;
+    border-radius: 5px;
+    border-color: aliceblue;
+    border-width: 5px;
+
+}
+#display img
+{
+    height: 500px;
+    max-width: 30%;
+    height: auto;
+    /* background-color: #0a1c2a; */
+    padding: 50px;
+}
+#display button
+{
+    /* margin-inline: auto; */
+    max-width:900px;
+    transform: none;
+    padding:15px;
+
+    border-color: #3daee9;
+    border-style:inset;
+    border-radius: 20px;
+    border-width: 0px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+}
+#display button:hover
+{
+    border-color: #b25300;
+    
+}
+#display button:active {
+    border-color: #f67400;
+    background: linear-gradient(to top, #0a1c2a 5%, #3daee9, #0a1c2a);
+
+}
+
+button
+{
+        min-width:130px;
+        margin: 5px;
+        padding: 15px;
+        
+
+        height: auto;
+        background-color: #0a1c2a;
+        color: antiquewhite;
+        font-size: 20px;
+            
+        border-color: #3daee9;
+        border-style: inset;
+        border-radius: 20px;
+        border-width: 0px;
+        border-left-width: 5px;
+        border-right-width: 5px;
+    
+}
+button:hover {
+    transform: rotate(.05rad);
+    padding: 15px;
+    min-width: 150px;
+    font-size: 25px;
+    color: #b25300;
+    border-color: #b25300;
+}
+
+button:active
+{
+    transform: rotate(-.03rad);
+    padding: 10px;
+    border-style: solid;
+    min-width: 130px;
+    font-size: 24px;
+    background: linear-gradient(to top,#3daee9,#0a1c2a);
+
+    color: #f67400;
+
+    border-color: #f67400;
+}
+
+
+ul button img
+{
+    max-width: 200px;
+    padding: 27px;
+}
+ul
+{
+    border: none;
+    padding: 0px;
+}
+.is-hidden
+{
+    display: none;
+}
+.roll-hidden
+{
+    display:none;
+}
+
+#Custom-Options
+{
+    margin-inline: auto;
+    color: antiquewhite;
+    width: fit-content;
+ 
+    background-color: #0a1c2a;
+    padding: 15px;
+        
+        
+    border-color: #3daee9;
+    border-style: inset;
+    border-radius: 20px;
+    border-width: 0px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+
+}
+#Custom-Options div
+{
+    width: fit-content;
+    margin-inline:auto;
+}
+
+#Override-Roll
+{
+    background-color: #111111;
+    color:antiquewhite;
+    width: 50px;
+
+    border-radius: 5px;
+}
+
+#custom-toggle
+{
+    background-color: #111111;
+    color: antiquewhite;
+    width: 50px;
+
+    border-radius: 5px;
+    border-color: #3daee9;
+}
