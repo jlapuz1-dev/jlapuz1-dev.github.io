@@ -104,6 +104,11 @@ ul
 {
     display: none;
 }
+.visible-off
+{
+    visibility: hidden;
+}
+
 .roll-hidden
 {
     display:none;

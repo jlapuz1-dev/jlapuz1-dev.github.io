@@ -78,7 +78,6 @@ function displayRolls()
 {
     rollOptions.classList.toggle("roll-hidden")
     customOptions.setAttribute("class", "is-hidden")
-
 }
 
 function displayCustom() 
@@ -86,11 +85,18 @@ function displayCustom()
     if(!customToggle.checked)
     {
         customOptions.setAttribute("class","is-hidden")
+        coinButton.removeAttribute("class")
+        d20Button.removeAttribute("class")
+        d6Button.removeAttribute("class")
 
     }
     else
     {
         customOptions.removeAttribute("class")
+        coinButton.setAttribute("class", "is-hidden")
+        d20Button.setAttribute("class", "is-hidden")
+        d6Button.setAttribute("class", "is-hidden")
+
     }
 
 }                                              
