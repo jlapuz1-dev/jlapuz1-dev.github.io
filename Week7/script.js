@@ -89,7 +89,7 @@ function updateDisplay()
     displayHigh.innerHTML = "High: " + high[index] + " F"
     displayLow.innerHTML = "Low: " + low[index] + " F"
     displaySunset.innerHTML = "Sunset at "+ sunset[index].split("T")[1]
-    displaySunrise.innerHTML = "Sunset at " + sunrise[index].split("T")[1]
+    displaySunrise.innerHTML = "Sunrise at " + sunrise[index].split("T")[1]
 
     if (index == 0) BackButton.setAttribute("class","is-hidden")
     else BackButton.removeAttribute("class")
