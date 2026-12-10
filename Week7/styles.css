@@ -1,0 +1,119 @@
+body
+{
+    background-color: #09161d;
+    text-align:center;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:e8e8e8;
+}
+div
+{
+    vertical-align: middle;
+    min-width: fit-content;
+    align-content: center;
+
+    border-radius: 5px;
+    border-color: e8e8e8;
+    border-width: 5px;
+
+}
+
+button
+{
+        min-width:130px;
+        margin: 5px;
+        padding: 5px;
+        
+
+        height: auto;
+        background-color: #0a1c2a;
+        color: antiquewhite;
+        font-size: 20px;
+            
+        border-color: #3daee9;
+        border-style: inset;
+        border-radius: 10px;
+        border-width: 0px;
+        border-left-width: 5px;
+        border-right-width: 5px;
+    
+}
+button:hover {
+    color: #b25300;
+    border-color: #b25300;
+}
+
+button:active
+{
+    padding: 6px;
+    border-style: solid;
+    background: linear-gradient(to top,#3daee9,#0a1c2a);
+
+    color: #f67400;
+
+    border-color: #f67400;
+}
+
+
+ul button img
+{
+    max-width: 200px;
+    padding: 27px;
+}
+ul
+{
+    border: none;
+    padding: 0px;
+}
+.is-hidden
+{
+    display: none;
+}
+.visible-off
+{
+    visibility: hidden;
+}
+
+#card 
+{
+    display: flex;
+    flex-direction: column;
+    width: 420px;
+    margin-inline: auto;
+    margin-top: 15%;
+    min-height: 650px;
+    background-color: #e8e8e8;
+
+    border-color: #3daee9;
+    border-style: inset;
+    border-radius: 20px;
+    border-width: 0px;
+    border-left-width: 4px;
+    border-right-width: 4px;
+}
+#options 
+{
+    margin-top:auto;
+    margin-bottom: 5px;
+
+}
+#weather
+{
+    margin-top: auto;
+}
+#weather h1 
+{
+    margin-inline: auto;
+    background-color: #10364d;
+    color: #e8e8e8;
+    width:fit-content;
+    padding: 15px;
+
+    border-color: #3daee9;
+    border-style: inset;
+    border-radius: 20px;
+    border-width: 0px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+
+
+}
